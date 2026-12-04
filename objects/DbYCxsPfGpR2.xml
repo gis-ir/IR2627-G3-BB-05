@@ -2,7 +2,7 @@
 <object id="DbYCxsPfGpR2" classes="use-case-exception" acceptedChildren="use-case-action" acceptedParents="use-case-step">
   <properties>
     <stringProperty name=":Proteus-name" category="general"><![CDATA[Error en documento de expedición]]></stringProperty>
-    <markdownProperty name="condition" category="general" tooltip="exception-condition"><![CDATA[al revisar el resumen mostrado en el paso 4 el gerente detecta un error en los depósitos o cantidades antes de firmar y decide no confirmar:]]></markdownProperty>
+    <markdownProperty name="condition" category="general" tooltip="exception-condition"><![CDATA[al revisar el resumen mostrado en el paso 4 el gerente detecta un error en los depósitos o cantidades antes de firmar y decide no confirmar]]></markdownProperty>
     <enumProperty name="termination" category="general" tooltip="exception-termination" choices="resumes failure-ending">resumes</enumProperty>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>
