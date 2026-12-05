@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<object id="LS27qwpMi4h5" classes="traceable-object paragraph" acceptedChildren=":Proteus-none" acceptedParents=":Proteus-document section" selectedCategory="detail">
+  <properties>
+    <stringProperty name=":Proteus-name" category="general"><![CDATA[Descripcción-DSS-006]]></stringProperty>
+    <dateProperty name=":Proteus-date" category="general">2026-12-05</dateProperty>
+    <stringProperty name="version" category="general"><![CDATA[1.0]]></stringProperty>
+    <traceProperty name="authors" category="general" acceptedTargets="stakeholder" traceType=":Proteus-author"/>
+    <traceProperty name="sources" category="general" acceptedTargets="stakeholder" traceType=":Proteus-information-source"/>
+    <markdownProperty name="text" category="detail"><![CDATA[El diagrama DSS-006 (Planificar tolvas) desarrolla el caso de uso CU-006, en el que el actor ACT-001 Gerente organiza el orden de molienda desde la Interfaz de gerencia. El subsistema Registro y seguimiento de la producción recupera a través de la Pasarela de lectura del ERP las recepciones de aceituna pendientes y el estado de ocupación, capacidad y tipo de fruto de las tolvas del molino. Cuando el gerente selecciona una recepción y la tolva de destino, el sistema valida las reglas de homogeneidad y segregación (REGN-001): si la aceituna resulta incompatible con el contenido de la tolva —como mezclar producción ecológica con API— (Excepción Paso 4a), rechaza la operación y solicita otra selección, mientras que si los kilogramos superan la capacidad libre (Excepción Paso 4b), propone dividir la recepción en varios lotes para repartir el excedente en otras tolvas compatibles. Tras presentar el resumen del lote para su validación —pudiendo el gerente cancelar y volver a la selección conservando los datos previos (Excepción Paso 7)—, la confirmación registra el lote en la tolva dentro de la Persistencia de datos propios y actualiza su capacidad ocupada y estado.]]></markdownProperty>
+    <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object" traceType=":Proteus-dependency"/>
+    <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
+  </properties>
+  <children/>
+</object>

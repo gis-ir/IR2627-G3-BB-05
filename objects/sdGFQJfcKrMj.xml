@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<object id="sdGFQJfcKrMj" classes="traceable-object paragraph" acceptedChildren=":Proteus-none" acceptedParents=":Proteus-document section" selectedCategory="detail">
+  <properties>
+    <stringProperty name=":Proteus-name" category="general"><![CDATA[Descripcción-DSS-001]]></stringProperty>
+    <dateProperty name=":Proteus-date" category="general">2026-12-05</dateProperty>
+    <stringProperty name="version" category="general"><![CDATA[1.0]]></stringProperty>
+    <traceProperty name="authors" category="general" acceptedTargets="stakeholder" traceType=":Proteus-author"/>
+    <traceProperty name="sources" category="general" acceptedTargets="stakeholder" traceType=":Proteus-information-source"/>
+    <markdownProperty name="text" category="detail"><![CDATA[El diagrama DSS-001 (Registrar información de producción) modela el caso de uso CU-001, iniciado por el actor ACT-002 Operario de molino a través de la Interfaz de planta. Tras seleccionar la opción de registro e introducir el código del lote, el subsistema Registro y seguimiento de la producción consulta mediante la Pasarela de lectura del ERP si dicho lote corresponde a un proceso de molturación activo; en caso contrario (Excepción Paso 3), muestra un error y solicita un nuevo código en bucle. Una vez validado el lote, se presenta el formulario de la fase en curso y el operario introduce las mediciones correspondientes (Parametro y sus especializaciones Talco, Temperatura, Centrifugado y Agua). El sistema prevalida los datos y, si la temperatura de la masa supera el límite de 27 °C establecido en REGN-004 (Excepción Paso 6), resalta el valor en rojo como advertencia visual. Antes de finalizar, el operario puede pulsar en corregir para editar los valores previos (Excepción Paso 7) o confirmar el registro, momento en el que la Persistencia de datos propios almacena los parámetros asociados al proceso y al usuario. Además, si se superó el umbral de temperatura, el flujo invoca al subsistema Gestión de incidencias para crear automáticamente una Incidencia crítica y generar una Alerta dirigida a cada Usuario activo, incluido el gerente (REGN-011), contemplando igualmente el guardado local en la tablet y su sincronización diferida si se interrumpe la conexión Wi-Fi (Excepción Paso 8, RQNF-001). ]]></markdownProperty>
+    <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object" traceType=":Proteus-dependency"/>
+    <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
+  </properties>
+  <children/>
+</object>
