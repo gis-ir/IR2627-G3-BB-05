@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<object id="TbvXFYU9BmGG" classes="use-case-action system-action" acceptedChildren=":Proteus-none" acceptedParents="use-case-exception">
+  <properties>
+    <stringProperty name=":Proteus-name" category="general"><![CDATA[Mensaje de error]]></stringProperty>
+    <markdownProperty name="description" category="general" tooltip="system-action-description"><![CDATA[muestra igualmente toda la trazabilidad interna capturada en el molino (movimientos de tolva, parámetros de batido/centrifugación e incidencias) e incluye un aviso destacado en pantalla indicando que "Los datos de procedencia de campo están temporalmente no disponibles por fallo de comunicación con el ERP"]]></markdownProperty>
+    <stringProperty name="performance" category="general" tooltip="performance"><![CDATA[]]></stringProperty>
+    <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
+  </properties>
+  <children/>
+</object>

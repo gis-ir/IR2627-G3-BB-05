@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<object id="FDVxSxSEM5XB" classes="use-case-exception" acceptedChildren="use-case-action" acceptedParents="use-case-step">
+  <properties>
+    <stringProperty name=":Proteus-name" category="general"><![CDATA[Código de lote o depósito inexistente]]></stringProperty>
+    <markdownProperty name="condition" category="general" tooltip="exception-condition"><![CDATA[el código de lote o identificador de depósito introducido por el gerente no existe o no coincide con ningún registro almacenado en la base de datos del sistema]]></markdownProperty>
+    <enumProperty name="termination" category="general" tooltip="exception-termination" choices="resumes failure-ending">resumes</enumProperty>
+    <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
+  </properties>
+  <children>
+    <child id="yP4KbG5bX3Ng"/>
+    <child id="aLfxyqFNcGvs"/>
+  </children>
+</object>
