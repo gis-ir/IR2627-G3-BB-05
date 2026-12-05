@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<object id="Gpd4Q3hcXXtB" classes="use-case-exception" acceptedChildren="use-case-action" acceptedParents="use-case-step">
+  <properties>
+    <stringProperty name=":Proteus-name" category="general"><![CDATA[Capacidad libre insuficiente en el depósito de destino (REGN-006)]]></stringProperty>
+    <markdownProperty name="condition" category="general" tooltip="exception-condition"><![CDATA[la cantidad de aceite a trasvasar excede el espacio libre disponible en el depósito de destino (provocando un desbordamiento)]]></markdownProperty>
+    <enumProperty name="termination" category="general" tooltip="exception-termination" choices="resumes failure-ending">resumes</enumProperty>
+    <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
+  </properties>
+  <children>
+    <child id="RBLhhiwgcDkW"/>
+    <child id="EQH3k5WJ8WmP"/>
+  </children>
+</object>

@@ -7,5 +7,8 @@
     <stringProperty name="performance" category="general" tooltip="performance"><![CDATA[]]></stringProperty>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>
-  <children/>
+  <children>
+    <child id="sDM5pEdBH53M"/>
+    <child id="ZyWGC7cun8TK"/>
+  </children>
 </object>

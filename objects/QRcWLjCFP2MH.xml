@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<object id="QRcWLjCFP2MH" classes="use-case-exception" acceptedChildren="use-case-action" acceptedParents="use-case-step">
+  <properties>
+    <stringProperty name=":Proteus-name" category="general"><![CDATA[Incompatibilidad de calidades entre depósitos (REGN-009)]]></stringProperty>
+    <markdownProperty name="condition" category="general" tooltip="exception-condition"><![CDATA[el depósito de origen contiene aceite Ecológico y el depósito de destino contiene aceite Convencional / API (o viceversa), o pertenecen a variedades incompatibles]]></markdownProperty>
+    <enumProperty name="termination" category="general" tooltip="exception-termination" choices="resumes failure-ending">resumes</enumProperty>
+    <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
+  </properties>
+  <children>
+    <child id="piNxyR9bykpf"/>
+    <child id="DfVkKQzK2hXD"/>
+  </children>
+</object>
