@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<object id="nihMsxT83MgB" classes="use-case-action system-action" acceptedChildren=":Proteus-none" acceptedParents="use-case-exception">
+  <properties>
+    <stringProperty name=":Proteus-name" category="general"><![CDATA[Persistencia en local]]></stringProperty>
+    <markdownProperty name="description" category="general" tooltip="system-action-description"><![CDATA[guarda la incidencia localmente en la memoria de la tablet (modo offline) conservando la marca de tiempo exacta del paso 4, muestra un aviso de "Incidencia guardada localmente (pendiente de sincronizar)" y la envía automáticamente al servidor y al panel de alertas del gerente (REGN-011) en cuanto se restablece la conexión.]]></markdownProperty>
+    <stringProperty name="performance" category="general" tooltip="performance"><![CDATA[]]></stringProperty>
+    <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
+  </properties>
+  <children/>
+</object>
