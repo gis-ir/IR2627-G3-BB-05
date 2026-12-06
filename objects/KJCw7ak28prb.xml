@@ -14,7 +14,13 @@
     <markdownProperty name="description" category="detail"><![CDATA[Formulario personal que permite al trabajador actualizar su información básica de contacto, su nombre de usuario y su código PIN de acceso, visualizando además su rol en el sistema. ]]></markdownProperty>
     <fileProperty name="diagram" category="detail" tooltip="file-info"><![CDATA[Capture d'écran 2026-11-22 184342.png]]></fileProperty>
     <integerProperty name="width" category="detail" tooltip="width-info">98</integerProperty>
-    <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement model-element" traceType=":Proteus-dependency"/>
+    <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement model-element" traceType=":Proteus-dependency">
+      <trace target="R4rr8cfmuajw" traceType=":Proteus-dependency"/>
+      <trace target="pSSNxaDtZi8F" traceType=":Proteus-dependency"/>
+      <trace target="QxTB2kZSFwLv" traceType=":Proteus-dependency"/>
+      <trace target="MopRunKgjwMW" traceType=":Proteus-dependency"/>
+      <trace target="hy2S2jovRf8D" traceType=":Proteus-dependency"/>
+    </traceProperty>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>
   <children/>

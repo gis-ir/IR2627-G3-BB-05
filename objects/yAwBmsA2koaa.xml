@@ -15,7 +15,10 @@
     <traceProperty name="sources" category="general" acceptedTargets="stakeholder" traceType=":Proteus-information-source"/>
     <booleanProperty name="is-composition" category="detail" tooltip="is-composition">false</booleanProperty>
     <markdownProperty name="description" category="detail"><![CDATA[Esta asociación representa el vaciado de una tolva.]]></markdownProperty>
-    <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement model-element" traceType=":Proteus-dependency"/>
+    <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement model-element" traceType=":Proteus-dependency">
+      <trace target="ZHw2gjQFburQ" traceType=":Proteus-dependency"/>
+      <trace target="XgkdJ5dC3D88" traceType=":Proteus-dependency"/>
+    </traceProperty>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>
   <children>
