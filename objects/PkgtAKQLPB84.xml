@@ -17,7 +17,10 @@
 Cuando la expedición proviene de varios depósitos, en extracción se define que cantidad se extrae de cada depósito.
 ]]></markdownProperty>
     <traceProperty name="constrained-elements" category="detail" tooltip="constrained-elements" acceptedTargets="model-element" traceType=":Proteus-constrains"/>
-    <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement model-element" traceType=":Proteus-dependency"/>
+    <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement model-element" traceType=":Proteus-dependency">
+      <trace target="CSPZwPDDZ7zh" traceType=":Proteus-dependency"/>
+      <trace target="joHrbgog2Jvz" traceType=":Proteus-dependency"/>
+    </traceProperty>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>
   <children/>
