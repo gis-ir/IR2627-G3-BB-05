@@ -3,7 +3,7 @@
   <properties>
     <codeProperty name=":Proteus-code" category="general" inmutable="true">
       <prefix><![CDATA[REST-]]></prefix>
-      <number>009</number>
+      <number>012</number>
       <suffix><![CDATA[]]></suffix>
     </codeProperty>
     <stringProperty name=":Proteus-name" category="general"><![CDATA[Restricción para incidencia]]></stringProperty>
@@ -13,12 +13,13 @@
       <trace target="NJC6e4R9vBYQ" traceType=":Proteus-author"/>
     </traceProperty>
     <traceProperty name="sources" category="general" acceptedTargets="stakeholder" traceType=":Proteus-information-source"/>
-    <markdownProperty name="description" category="detail"><![CDATA[RN: si origen = manual, se registra ya resuelta
-(si no conlleva varios días)
-RN: si origen = automática, el usuario no la registra
-RN: como máximo un recurso afectado (tolva,
-línea, depósito), coherente con zona.
-]]></markdownProperty>
+    <markdownProperty name="description" category="detail"><![CDATA[(REGN-010): resuelta si tiene fechaHoraResolucion, que es fechaHoraIncidencia no nulo.
+
+Manual: la registra un usuario, con su resolución (salvo si dura varios días).
+
+Automática: sin usuario ni resolución al generarse.
+
+Como máximo un recurso afectado, coherente con zona. Si el recurso ya tiene una abierta, se avisa.]]></markdownProperty>
     <traceProperty name="constrained-elements" category="detail" tooltip="constrained-elements" acceptedTargets="model-element" traceType=":Proteus-constrains"/>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement model-element" traceType=":Proteus-dependency">
       <trace target="4Vm7NxoEZqtF" traceType=":Proteus-dependency"/>

@@ -3,7 +3,7 @@
   <properties>
     <codeProperty name=":Proteus-code" category="general" inmutable="true">
       <prefix><![CDATA[REST-]]></prefix>
-      <number>001</number>
+      <number>003</number>
       <suffix><![CDATA[]]></suffix>
     </codeProperty>
     <stringProperty name=":Proteus-name" category="general"><![CDATA[Restricción lote tolva]]></stringProperty>
@@ -13,9 +13,11 @@
       <trace target="NJC6e4R9vBYQ" traceType=":Proteus-author"/>
     </traceProperty>
     <traceProperty name="sources" category="general" acceptedTargets="stakeholder" traceType=":Proteus-information-source"/>
-    <markdownProperty name="description" category="detail"><![CDATA[(REGN-001): un lote debe ser homogéneo en variedad,madurez y calidad. 
-Es creado por gerente o jefe de molino. 
-Las tolvas se organizan por variedad y calidad.]]></markdownProperty>
+    <markdownProperty name="description" category="detail"><![CDATA[Lo crea el gerente o el jefe de molino.
+
+Orden es único entre los lotes pendientes.
+
+finLlenado ≥ inicioLlenado.]]></markdownProperty>
     <traceProperty name="constrained-elements" category="detail" tooltip="constrained-elements" acceptedTargets="model-element" traceType=":Proteus-constrains"/>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement model-element" traceType=":Proteus-dependency">
       <trace target="Rne7cjhQSaEQ" traceType=":Proteus-dependency"/>

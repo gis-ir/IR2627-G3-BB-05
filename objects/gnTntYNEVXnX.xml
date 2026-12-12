@@ -3,7 +3,7 @@
   <properties>
     <codeProperty name=":Proteus-code" category="general" inmutable="true">
       <prefix><![CDATA[REST-]]></prefix>
-      <number>008</number>
+      <number>009</number>
       <suffix><![CDATA[]]></suffix>
     </codeProperty>
     <stringProperty name=":Proteus-name" category="general"><![CDATA[Restricción para depósito]]></stringProperty>
@@ -13,7 +13,11 @@
       <trace target="NJC6e4R9vBYQ" traceType=":Proteus-author"/>
     </traceProperty>
     <traceProperty name="sources" category="general" acceptedTargets="stakeholder" traceType=":Proteus-information-source"/>
-    <markdownProperty name="description" category="detail"><![CDATA[RN: no mezcla ecológico con API. No mezlca virgen extra con virgen.]]></markdownProperty>
+    <markdownProperty name="description" category="detail"><![CDATA[No mezcla ecológico con API.
+
+0 ≤ capacidadOcupada ≤ capacidadMaxima.
+
+/estado: vacio si ocupada = 0, lleno si = máxima, parcialmenteLleno en otro caso.]]></markdownProperty>
     <traceProperty name="constrained-elements" category="detail" tooltip="constrained-elements" acceptedTargets="model-element" traceType=":Proteus-constrains"/>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement model-element" traceType=":Proteus-dependency">
       <trace target="ux2KufBetpMe" traceType=":Proteus-dependency"/>

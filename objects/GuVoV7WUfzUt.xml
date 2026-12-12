@@ -14,7 +14,7 @@
     </traceProperty>
     <traceProperty name="sources" category="general" acceptedTargets="stakeholder" traceType=":Proteus-information-source"/>
     <booleanProperty name="is-composition" category="detail" tooltip="is-composition">false</booleanProperty>
-    <markdownProperty name="description" category="detail"><![CDATA[Esta asociación representa el registro de una incidencia por parte de un usuario.]]></markdownProperty>
+    <markdownProperty name="description" category="detail"><![CDATA[Esta asociación representa el registro de una incidencia por parte de un usuario. Si una incidencia no es registrada por un usuario significa que la incidencia se ha generado automáticamente.]]></markdownProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement model-element" traceType=":Proteus-dependency">
       <trace target="sh4yvCksKbkS" traceType=":Proteus-dependency"/>
       <trace target="yuasfb7zLg4g" traceType=":Proteus-dependency"/>

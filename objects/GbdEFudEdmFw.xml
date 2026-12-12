@@ -3,7 +3,7 @@
   <properties>
     <stringProperty name=":Proteus-name" category="general"><![CDATA[fechaFin]]></stringProperty>
     <stringProperty name="type" category="general"><![CDATA[datetime]]></stringProperty>
-    <markdownProperty name="description" category="detail"><![CDATA[día y hora de fin de la descarga.]]></markdownProperty>
+    <markdownProperty name="description" category="detail"><![CDATA[atributo opcional que representa el día y hora de fin de la descarga.]]></markdownProperty>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>
   <children/>

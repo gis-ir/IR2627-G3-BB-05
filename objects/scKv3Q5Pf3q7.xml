@@ -9,7 +9,7 @@
     </traceProperty>
     <traceProperty name="sources" category="general" acceptedTargets="stakeholder" traceType=":Proteus-information-source"/>
     <markdownProperty name="text" category="detail"><![CDATA[**USUARIO**
-Alterna entre inactivo y activo al iniciar y cerrar sesión, y el gerente puede dar de baja al usuario estando inactivo.]]></markdownProperty>
+Alterna entre inactivo y activo al iniciar y cerrar sesión.]]></markdownProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object" traceType=":Proteus-dependency"/>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>
