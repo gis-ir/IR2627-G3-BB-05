@@ -1,0 +1,330 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="DSS-002 Registrar incidencias de producción" id="dss">
+    <mxGraphModel dx="2614" dy="2007" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1776" pageHeight="1772" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c2" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#fde7f3;strokeColor=#d36ba6;fontSize=10;spacingTop=-2;fontFamily=Helvetica;fontColor=#000000;" value="ACT-003&lt;br&gt;Personal de la almazara" vertex="1">
+          <mxGeometry height="38" width="22" x="111" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#fde7f3;strokeColor=#d36ba6;fontSize=10;spacingTop=-2;fontFamily=Helvetica;fontColor=#000000;" value="ACT-003&lt;br&gt;Personal de la almazara" vertex="1">
+          <mxGeometry height="38" width="22" x="111" y="1698" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#e3f7f7;strokeColor=#3fbcbc;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value=":InterfazPlanta" vertex="1">
+          <mxGeometry height="34" width="110" x="579" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#e3f7f7;strokeColor=#3fbcbc;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value=":InterfazPlanta" vertex="1">
+          <mxGeometry height="34" width="110" x="579" y="1708" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#e6f6e6;strokeColor=#5fb55f;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value=":GestionIncidencias" vertex="1">
+          <mxGeometry height="34" width="136" x="958" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c7" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#e6f6e6;strokeColor=#5fb55f;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value=":GestionIncidencias" vertex="1">
+          <mxGeometry height="34" width="136" x="958" y="1708" as="geometry" />
+        </mxCell>
+        <mxCell id="c8" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#e0f6fb;strokeColor=#33b8d4;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value=":PasarelaERP" vertex="1">
+          <mxGeometry height="34" width="110" x="1255" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c9" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#e0f6fb;strokeColor=#33b8d4;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value=":PasarelaERP" vertex="1">
+          <mxGeometry height="34" width="110" x="1255" y="1708" as="geometry" />
+        </mxCell>
+        <mxCell id="c10" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#efe9fb;strokeColor=#9b7fd4;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value=":PersistenciaDatosPropios" vertex="1">
+          <mxGeometry height="34" width="175" x="1395" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c11" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#efe9fb;strokeColor=#9b7fd4;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value=":PersistenciaDatosPropios" vertex="1">
+          <mxGeometry height="34" width="175" x="1395" y="1708" as="geometry" />
+        </mxCell>
+        <mxCell id="c12" edge="1" parent="1" style="html=1;endArrow=none;strokeColor=#8c8c8c;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="122" y="74" as="sourcePoint" />
+            <mxPoint x="122" y="1698" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c13" edge="1" parent="1" style="html=1;endArrow=none;strokeColor=#8c8c8c;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="634" y="74" as="sourcePoint" />
+            <mxPoint x="634" y="1698" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c14" edge="1" parent="1" style="html=1;endArrow=none;strokeColor=#8c8c8c;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1026" y="74" as="sourcePoint" />
+            <mxPoint x="1026" y="1698" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c15" edge="1" parent="1" style="html=1;endArrow=none;strokeColor=#8c8c8c;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1310" y="74" as="sourcePoint" />
+            <mxPoint x="1310" y="1698" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c16" edge="1" parent="1" style="html=1;endArrow=none;strokeColor=#8c8c8c;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1482" y="74" as="sourcePoint" />
+            <mxPoint x="1482" y="1698" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c17" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;fillColor=#e3f7f7;strokeColor=#3fbcbc;" value="" vertex="1">
+          <mxGeometry height="1540" width="10" x="629" y="98" as="geometry" />
+        </mxCell>
+        <mxCell id="c18" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;fillColor=#e6f6e6;strokeColor=#5fb55f;" value="" vertex="1">
+          <mxGeometry height="1472" width="10" x="1021" y="132" as="geometry" />
+        </mxCell>
+        <mxCell id="c19" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;fillColor=#e0f6fb;strokeColor=#33b8d4;" value="" vertex="1">
+          <mxGeometry height="44" width="10" x="1305" y="166" as="geometry" />
+        </mxCell>
+        <mxCell id="c20" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;fillColor=#efe9fb;strokeColor=#9b7fd4;" value="" vertex="1">
+          <mxGeometry height="994" width="10" x="1478" y="576" as="geometry" />
+        </mxCell>
+        <mxCell id="c21" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;endSize=7;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="1. seleccionarRegistrarIncidencia()">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="122" y="102" as="sourcePoint" />
+            <mxPoint x="629" y="102" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c22" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;endSize=7;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="2a. obtenerDatosFormularioIncidencia()">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="639" y="136" as="sourcePoint" />
+            <mxPoint x="1021" y="136" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c23" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;endSize=7;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="2b. consultarRecursosPlanta()">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1031" y="170" as="sourcePoint" />
+            <mxPoint x="1305" y="170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c24" edge="1" parent="1" style="html=1;endArrow=open;endSize=7;dashed=1;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="2c. listaRecursos(tolvas, lineas, depositos)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1305" y="204" as="sourcePoint" />
+            <mxPoint x="1031" y="204" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c25" edge="1" parent="1" style="html=1;endArrow=open;endSize=7;dashed=1;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="2d. datosFormulario(tiposIncidencia, zonas, recursos)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1021" y="238" as="sourcePoint" />
+            <mxPoint x="639" y="238" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c26" edge="1" parent="1" style="html=1;endArrow=open;endSize=7;dashed=1;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="2. mostrarFormularioIncidencia()">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="629" y="272" as="sourcePoint" />
+            <mxPoint x="122" y="272" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c27" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;endSize=7;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="3. introducirDatosIncidencia(tipo, zona, recurso, gravedad, comentarios, resuelta)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="122" y="350" as="sourcePoint" />
+            <mxPoint x="629" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c28" edge="1" parent="1" style="html=1;endArrow=open;endSize=7;dashed=1;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="3.1. resaltarCamposPendientes()">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="629" y="428" as="sourcePoint" />
+            <mxPoint x="122" y="428" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c29" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;endSize=7;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="4a. prepararResumenIncidencia(datos)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="639" y="502" as="sourcePoint" />
+            <mxPoint x="1021" y="502" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c30" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;endSize=7;align=left;verticalAlign=middle;spacingLeft=4;labelBackgroundColor=none;fontSize=11;rounded=0;fontFamily=Helvetica;fontColor=#000000;" value="4b. asignarFechaHoraActual()">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1059" y="536" />
+              <mxPoint x="1059" y="556" />
+            </Array>
+            <mxPoint x="1031" y="536" as="sourcePoint" />
+            <mxPoint x="1031" y="556" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c31" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;endSize=7;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="4c. consultarIncidenciaAbierta(zona, recurso)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1031" y="580" as="sourcePoint" />
+            <mxPoint x="1478" y="580" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c32" edge="1" parent="1" style="html=1;endArrow=open;endSize=7;dashed=1;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="4d. incidenciaAbierta(resultado)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1478" y="614" as="sourcePoint" />
+            <mxPoint x="1031" y="614" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c33" edge="1" parent="1" style="html=1;endArrow=open;endSize=7;dashed=1;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="4.1a. resumenConAviso(datos, incidenciaAbierta)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1021" y="692" as="sourcePoint" />
+            <mxPoint x="639" y="692" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c34" edge="1" parent="1" style="html=1;endArrow=open;endSize=7;dashed=1;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="4.1. mostrarAvisoIncidenciaAbierta(&amp;quot;¿Actualizar la existente o cerrarla primero?&amp;quot;)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="629" y="726" as="sourcePoint" />
+            <mxPoint x="122" y="726" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c35" edge="1" parent="1" style="html=1;endArrow=open;endSize=7;dashed=1;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="4e. resumenIncidencia(datos, fechaHoraIncidencia)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1021" y="800" as="sourcePoint" />
+            <mxPoint x="639" y="800" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c36" edge="1" parent="1" style="html=1;endArrow=open;endSize=7;dashed=1;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="4. mostrarResumenIncidencia()">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="629" y="834" as="sourcePoint" />
+            <mxPoint x="122" y="834" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c37" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=30;height=18;fontStyle=1;fillColor=none;swimlaneFillColor=none;strokeColor=#4d4d4d;fontSize=10;fontFamily=Helvetica;fontColor=#000000;" value="alt" vertex="1">
+          <mxGeometry height="226" width="1716" x="30" y="648" as="geometry" />
+        </mxCell>
+        <mxCell id="c38" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=10;fontFamily=Helvetica;fontColor=#000000;" value="[Excepción Paso 4: el recurso ya tiene una incidencia abierta (REGN-010)]" vertex="1">
+          <mxGeometry height="16" width="402" x="687" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="c39" edge="1" parent="1" style="html=1;endArrow=none;dashed=1;strokeColor=#4d4d4d;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30" y="752" as="sourcePoint" />
+            <mxPoint x="1746" y="752" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c40" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=10;fontFamily=Helvetica;fontColor=#000000;" value="[No hay ninguna incidencia abierta en ese recurso]" vertex="1">
+          <mxGeometry height="16" width="280" x="748" y="755" as="geometry" />
+        </mxCell>
+        <mxCell id="c41" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=30;height=18;fontStyle=1;fillColor=none;swimlaneFillColor=none;strokeColor=#4d4d4d;fontSize=10;fontFamily=Helvetica;fontColor=#000000;" value="alt" vertex="1">
+          <mxGeometry height="516" width="1734" x="21" y="384" as="geometry" />
+        </mxCell>
+        <mxCell id="c42" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=10;fontFamily=Helvetica;fontColor=#000000;" value="[Excepción Paso 3: falta algún campo obligatorio (tipo, zona o gravedad)]" vertex="1">
+          <mxGeometry height="16" width="398" x="688" y="386" as="geometry" />
+        </mxCell>
+        <mxCell id="c43" edge="1" parent="1" style="html=1;endArrow=none;dashed=1;strokeColor=#4d4d4d;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="21" y="454" as="sourcePoint" />
+            <mxPoint x="1754" y="454" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c44" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=10;fontFamily=Helvetica;fontColor=#000000;" value="[Campos obligatorios completos]" vertex="1">
+          <mxGeometry height="16" width="184" x="796" y="457" as="geometry" />
+        </mxCell>
+        <mxCell id="c45" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;endSize=7;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="5.1. pulsarCorregir()">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="122" y="964" as="sourcePoint" />
+            <mxPoint x="629" y="964" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c46" edge="1" parent="1" style="html=1;endArrow=open;endSize=7;dashed=1;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="5.2. mostrarFormularioConDatosPrevios()">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="629" y="998" as="sourcePoint" />
+            <mxPoint x="122" y="998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c47" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;endSize=7;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="5. confirmarRegistro()">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="122" y="1072" as="sourcePoint" />
+            <mxPoint x="629" y="1072" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c48" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=30;height=18;fontStyle=1;fillColor=none;swimlaneFillColor=none;strokeColor=#4d4d4d;fontSize=10;fontFamily=Helvetica;fontColor=#000000;" value="alt" vertex="1">
+          <mxGeometry height="192" width="1734" x="21" y="920" as="geometry" />
+        </mxCell>
+        <mxCell id="c49" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=10;fontFamily=Helvetica;fontColor=#000000;" value="[Excepción Paso 5: el usuario pulsa &amp;quot;Corregir&amp;quot;]" vertex="1">
+          <mxGeometry height="16" width="258" x="759" y="922" as="geometry" />
+        </mxCell>
+        <mxCell id="c50" edge="1" parent="1" style="html=1;endArrow=none;dashed=1;strokeColor=#4d4d4d;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="21" y="1024" as="sourcePoint" />
+            <mxPoint x="1754" y="1024" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c51" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=10;fontFamily=Helvetica;fontColor=#000000;" value="[Secuencia normal: el usuario confirma]" vertex="1">
+          <mxGeometry height="16" width="222" x="777" y="1027" as="geometry" />
+        </mxCell>
+        <mxCell id="c52" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=39;height=18;fontStyle=1;fillColor=none;swimlaneFillColor=none;strokeColor=#4d4d4d;fontSize=10;fontFamily=Helvetica;fontColor=#000000;" value="loop" vertex="1">
+          <mxGeometry height="832" width="1752" x="12" y="306" as="geometry" />
+        </mxCell>
+        <mxCell id="c53" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=10;fontFamily=Helvetica;fontColor=#000000;" value="[Hasta confirmar los datos sin corregir (Pasos 3-5)]" vertex="1">
+          <mxGeometry height="16" width="280" x="748" y="308" as="geometry" />
+        </mxCell>
+        <mxCell id="c54" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;endSize=7;align=left;verticalAlign=middle;spacingLeft=4;labelBackgroundColor=none;fontSize=11;rounded=0;fontFamily=Helvetica;fontColor=#000000;" value="6.1a. guardarIncidenciaLocal(datos, fechaHoraIncidencia)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="667" y="1202" />
+              <mxPoint x="667" y="1222" />
+            </Array>
+            <mxPoint x="639" y="1202" as="sourcePoint" />
+            <mxPoint x="639" y="1222" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c55" edge="1" parent="1" style="html=1;endArrow=open;endSize=7;dashed=1;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="6.1. mostrarAviso(&amp;quot;Incidencia guardada localmente (pendiente de sincronizar)&amp;quot;)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="629" y="1246" as="sourcePoint" />
+            <mxPoint x="122" y="1246" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c56" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff4c2;strokeColor=#d6b656;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="Al recuperar la conexión se envía al servidor&lt;br&gt;y se generan las alertas (RQNF-001, REGN-011)" vertex="1">
+          <mxGeometry height="42" width="280" x="656" y="1280" as="geometry" />
+        </mxCell>
+        <mxCell id="c57" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;endSize=7;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="6a. registrarIncidencia(datos, fechaHoraIncidencia, idUsuario)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="639" y="1374" as="sourcePoint" />
+            <mxPoint x="1021" y="1374" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c58" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;endSize=7;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="6b. crearIncidencia(origen=&amp;quot;manual&amp;quot;, datos, idUsuario)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1031" y="1408" as="sourcePoint" />
+            <mxPoint x="1478" y="1408" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c59" edge="1" parent="1" style="html=1;endArrow=open;endSize=7;dashed=1;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="6c. incidenciaCreada(idIncidencia)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1478" y="1442" as="sourcePoint" />
+            <mxPoint x="1031" y="1442" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c60" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;endSize=7;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="6d. crearAlertas(idIncidencia, gravedad, usuariosActivos)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1031" y="1476" as="sourcePoint" />
+            <mxPoint x="1478" y="1476" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c61" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff4c2;strokeColor=#d6b656;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="REGN-011: una alerta por cada&lt;br&gt;usuario activo, incluido el gerente" vertex="1">
+          <mxGeometry height="42" width="205" x="1504" y="1510" as="geometry" />
+        </mxCell>
+        <mxCell id="c62" edge="1" parent="1" style="html=1;endArrow=open;endSize=7;dashed=1;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="6e. alertasCreadas(OK)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1478" y="1564" as="sourcePoint" />
+            <mxPoint x="1031" y="1564" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c63" edge="1" parent="1" style="html=1;endArrow=open;endSize=7;dashed=1;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="6f. confirmarRegistro(idIncidencia)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1021" y="1598" as="sourcePoint" />
+            <mxPoint x="639" y="1598" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c64" edge="1" parent="1" style="html=1;endArrow=open;endSize=7;dashed=1;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="7. mostrarConfirmacion(&amp;quot;Incidencia registrada correctamente&amp;quot;)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="629" y="1632" as="sourcePoint" />
+            <mxPoint x="122" y="1632" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c65" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=30;height=18;fontStyle=1;fillColor=none;swimlaneFillColor=none;strokeColor=#4d4d4d;fontSize=10;fontFamily=Helvetica;fontColor=#000000;" value="alt" vertex="1">
+          <mxGeometry height="514" width="1752" x="12" y="1158" as="geometry" />
+        </mxCell>
+        <mxCell id="c66" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=10;fontFamily=Helvetica;fontColor=#000000;" value="[Excepción Paso 6: se interrumpe la conexión con el servidor]" vertex="1">
+          <mxGeometry height="16" width="337" x="719" y="1160" as="geometry" />
+        </mxCell>
+        <mxCell id="c67" edge="1" parent="1" style="html=1;endArrow=none;dashed=1;strokeColor=#4d4d4d;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="12" y="1326" as="sourcePoint" />
+            <mxPoint x="1764" y="1326" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c68" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=10;fontFamily=Helvetica;fontColor=#000000;" value="[Conexión disponible]" vertex="1">
+          <mxGeometry height="16" width="124" x="826" y="1329" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

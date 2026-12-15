@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<object id="tM3D2gGdCjJN" classes="traceable-object paragraph" acceptedChildren=":Proteus-none" acceptedParents=":Proteus-document section" selectedCategory="detail">
+  <properties>
+    <stringProperty name=":Proteus-name" category="general"><![CDATA[Descripcción-DSS-002]]></stringProperty>
+    <dateProperty name=":Proteus-date" category="general">2026-12-15</dateProperty>
+    <stringProperty name="version" category="general"><![CDATA[1.0]]></stringProperty>
+    <traceProperty name="authors" category="general" acceptedTargets="stakeholder" traceType=":Proteus-author"/>
+    <traceProperty name="sources" category="general" acceptedTargets="stakeholder" traceType=":Proteus-information-source"/>
+    <markdownProperty name="text" category="detail"><![CDATA[El diagrama DSS-002 (registrar incidencias de producción) corresponde al caso de uso CU-002, que inicia el personal de la almazara (ACT-003) desde la Interfaz de planta. Cuando el trabajador elige registrar una incidencia, el subsistema Gestión de incidencias pide a la Pasarela de lectura del ERP las tolvas, las líneas de molturación y los depósitos de la planta. Así, el formulario puede mostrar qué recursos se pueden ver afectados según la zona que se elija.
+El trabajador rellena el tipo de incidencia, la zona, el recurso afectado, la gravedad, unos comentarios y si ya está resuelta. Si deja sin rellenar algún campo obligatorio (Excepción Paso 3), la interfaz se lo marca y no le deja seguir. Cuando está todo completo, el sistema pone la fecha y la hora actuales y mira en la Persistencia de datos propios si ese recurso ya tiene una incidencia abierta. Si la tiene (Excepción Paso 4, REGN-010), avisa al usuario y le pregunta si quiere actualizar la que ya existe o cerrarla antes. Si no, le muestra un resumen para que lo revise. Desde ahí puede darle a "Corregir" para volver al formulario sin perder lo escrito (Excepción Paso 5) o confirmar.
+Al confirmar pueden pasar dos cosas. Si se ha cortado la conexión con el servidor (Excepción Paso 6, RQNF-001), la incidencia se queda guardada en la tablet y se envía cuando vuelva la conexión. Si hay conexión, se guarda en la Persistencia de datos propios con origen manual y con el usuario que la ha registrado, y se crea una alerta para cada usuario activo, incluido siempre el gerente (REGN-011). Al terminar, la interfaz confirma al trabajador que la incidencia se ha registrado.]]></markdownProperty>
+    <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object" traceType=":Proteus-dependency"/>
+    <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
+  </properties>
+  <children/>
+</object>

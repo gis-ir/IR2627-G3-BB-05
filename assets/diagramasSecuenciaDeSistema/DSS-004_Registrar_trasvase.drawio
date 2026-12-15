@@ -1,0 +1,356 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="DSS-004 Registrar trasvase de aceite" id="dss">
+    <mxGraphModel dx="1743" dy="1338" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2076" pageHeight="1774" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c2" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#fde7f3;strokeColor=#d36ba6;fontSize=10;spacingTop=-2;fontFamily=Helvetica;fontColor=#000000;" value="ACT-001&lt;br&gt;Gerente" vertex="1">
+          <mxGeometry height="38" width="22" x="84" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#fde7f3;strokeColor=#d36ba6;fontSize=10;spacingTop=-2;fontFamily=Helvetica;fontColor=#000000;" value="ACT-001&lt;br&gt;Gerente" vertex="1">
+          <mxGeometry height="38" width="22" x="84" y="1700" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#e3f7f7;strokeColor=#3fbcbc;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value=":InterfazGerencia" vertex="1">
+          <mxGeometry height="34" width="125" x="608" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#e3f7f7;strokeColor=#3fbcbc;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value=":InterfazGerencia" vertex="1">
+          <mxGeometry height="34" width="125" x="608" y="1710" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#fff1e0;strokeColor=#f0a040;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value=":RegistroProduccion" vertex="1">
+          <mxGeometry height="34" width="140" x="1115" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c7" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#fff1e0;strokeColor=#f0a040;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value=":RegistroProduccion" vertex="1">
+          <mxGeometry height="34" width="140" x="1115" y="1710" as="geometry" />
+        </mxCell>
+        <mxCell id="c8" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#e0f6fb;strokeColor=#33b8d4;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value=":PasarelaERP" vertex="1">
+          <mxGeometry height="34" width="110" x="1560" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c9" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#e0f6fb;strokeColor=#33b8d4;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value=":PasarelaERP" vertex="1">
+          <mxGeometry height="34" width="110" x="1560" y="1710" as="geometry" />
+        </mxCell>
+        <mxCell id="c10" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#efe9fb;strokeColor=#9b7fd4;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value=":PersistenciaDatosPropios" vertex="1">
+          <mxGeometry height="34" width="175" x="1700" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c11" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#efe9fb;strokeColor=#9b7fd4;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value=":PersistenciaDatosPropios" vertex="1">
+          <mxGeometry height="34" width="175" x="1700" y="1710" as="geometry" />
+        </mxCell>
+        <mxCell id="c12" edge="1" parent="1" style="html=1;endArrow=none;strokeColor=#8c8c8c;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="95" y="74" as="sourcePoint" />
+            <mxPoint x="95" y="1700" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c13" edge="1" parent="1" style="html=1;endArrow=none;strokeColor=#8c8c8c;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="670" y="74" as="sourcePoint" />
+            <mxPoint x="670" y="1700" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c14" edge="1" parent="1" style="html=1;endArrow=none;strokeColor=#8c8c8c;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1185" y="74" as="sourcePoint" />
+            <mxPoint x="1185" y="1700" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c15" edge="1" parent="1" style="html=1;endArrow=none;strokeColor=#8c8c8c;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1615" y="74" as="sourcePoint" />
+            <mxPoint x="1615" y="1700" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c16" edge="1" parent="1" style="html=1;endArrow=none;strokeColor=#8c8c8c;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1788" y="74" as="sourcePoint" />
+            <mxPoint x="1788" y="1700" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c17" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;fillColor=#e3f7f7;strokeColor=#3fbcbc;" value="" vertex="1">
+          <mxGeometry height="1568" width="10" x="665" y="98" as="geometry" />
+        </mxCell>
+        <mxCell id="c18" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;fillColor=#fff1e0;strokeColor=#f0a040;" value="" vertex="1">
+          <mxGeometry height="1500" width="10" x="1180" y="132" as="geometry" />
+        </mxCell>
+        <mxCell id="c19" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;fillColor=#e0f6fb;strokeColor=#33b8d4;" value="" vertex="1">
+          <mxGeometry height="44" width="10" x="1610" y="166" as="geometry" />
+        </mxCell>
+        <mxCell id="c20" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;fillColor=#efe9fb;strokeColor=#9b7fd4;" value="" vertex="1">
+          <mxGeometry height="166" width="10" x="1782" y="1432" as="geometry" />
+        </mxCell>
+        <mxCell id="c21" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;endSize=7;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="1. seleccionarRegistrarTrasvase()">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="95" y="102" as="sourcePoint" />
+            <mxPoint x="665" y="102" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c22" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;endSize=7;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="2a. obtenerDepositos()">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="675" y="136" as="sourcePoint" />
+            <mxPoint x="1180" y="136" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c23" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;endSize=7;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="2b. consultarDepositos()">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1190" y="170" as="sourcePoint" />
+            <mxPoint x="1610" y="170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c24" edge="1" parent="1" style="html=1;endArrow=open;endSize=7;dashed=1;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="2c. listaDepositos(capacidad, ocupacion, tipoAceite, tipoProduccion)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1610" y="204" as="sourcePoint" />
+            <mxPoint x="1190" y="204" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c25" edge="1" parent="1" style="html=1;endArrow=open;endSize=7;dashed=1;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="2d. datosDepositos(listaDepositos)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1180" y="238" as="sourcePoint" />
+            <mxPoint x="675" y="238" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c26" edge="1" parent="1" style="html=1;endArrow=open;endSize=7;dashed=1;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="2. mostrarFormularioTrasvase()">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="665" y="316" as="sourcePoint" />
+            <mxPoint x="95" y="316" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c27" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;endSize=7;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="3. introducirDatosTrasvase(idOrigen, idDestino, cantidad, comentariosMezcla)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="95" y="350" as="sourcePoint" />
+            <mxPoint x="665" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c28" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;endSize=7;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="4a. validarTrasvase(idOrigen, idDestino, cantidad)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="675" y="384" as="sourcePoint" />
+            <mxPoint x="1180" y="384" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c29" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;endSize=7;align=left;verticalAlign=middle;spacingLeft=4;labelBackgroundColor=none;fontSize=11;rounded=0;fontFamily=Helvetica;fontColor=#000000;" value="4b. comprobarDepositosYCantidad()">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1218" y="418" />
+              <mxPoint x="1218" y="438" />
+            </Array>
+            <mxPoint x="1190" y="418" as="sourcePoint" />
+            <mxPoint x="1190" y="438" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c30" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;endSize=7;align=left;verticalAlign=middle;spacingLeft=4;labelBackgroundColor=none;fontSize=11;rounded=0;fontFamily=Helvetica;fontColor=#000000;" value="5a. comprobarCapacidadYCompatibilidad()">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1218" y="462" />
+              <mxPoint x="1218" y="482" />
+            </Array>
+            <mxPoint x="1190" y="462" as="sourcePoint" />
+            <mxPoint x="1190" y="482" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c31" edge="1" parent="1" style="html=1;endArrow=open;endSize=7;dashed=1;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="4.1a. error(&amp;quot;Los depósitos deben ser diferentes&amp;quot;)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1180" y="550" as="sourcePoint" />
+            <mxPoint x="675" y="550" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c32" edge="1" parent="1" style="html=1;endArrow=open;endSize=7;dashed=1;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="4.1. mostrarError(&amp;quot;El depósito de origen y el de destino deben ser diferentes&amp;quot;)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="665" y="584" as="sourcePoint" />
+            <mxPoint x="95" y="584" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c33" edge="1" parent="1" style="html=1;endArrow=open;endSize=7;dashed=1;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="4.1a. error(saldoMaximoOrigen)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1180" y="658" as="sourcePoint" />
+            <mxPoint x="675" y="658" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c34" edge="1" parent="1" style="html=1;endArrow=open;endSize=7;dashed=1;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="4.1. mostrarSaldoMaximoYCorregirCantidad()">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="665" y="692" as="sourcePoint" />
+            <mxPoint x="95" y="692" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c35" edge="1" parent="1" style="html=1;endArrow=open;endSize=7;dashed=1;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="5.1a. error(capacidadLibreDestino)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1180" y="766" as="sourcePoint" />
+            <mxPoint x="675" y="766" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c36" edge="1" parent="1" style="html=1;endArrow=open;endSize=7;dashed=1;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="5.1. mostrarCapacidadLibreYCorregir()">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="665" y="800" as="sourcePoint" />
+            <mxPoint x="95" y="800" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c37" edge="1" parent="1" style="html=1;endArrow=open;endSize=7;dashed=1;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="5.1a. error(&amp;quot;Operación no permitida&amp;quot;)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1180" y="874" as="sourcePoint" />
+            <mxPoint x="675" y="874" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c38" edge="1" parent="1" style="html=1;endArrow=open;endSize=7;dashed=1;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="5.1. mostrarAlertaCritica(&amp;quot;No se pueden mezclar distintas calidades o variedades de aceite&amp;quot;)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="665" y="908" as="sourcePoint" />
+            <mxPoint x="95" y="908" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c39" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;endSize=7;align=left;verticalAlign=middle;spacingLeft=4;labelBackgroundColor=none;fontSize=11;rounded=0;fontFamily=Helvetica;fontColor=#000000;" value="5b. calcularEstadoResultante()">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1218" y="982" />
+              <mxPoint x="1218" y="1002" />
+            </Array>
+            <mxPoint x="1190" y="982" as="sourcePoint" />
+            <mxPoint x="1190" y="1002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c40" edge="1" parent="1" style="html=1;endArrow=open;endSize=7;dashed=1;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="6a. resumenTrasvase(datos, estadoResultanteDepositos)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1180" y="1026" as="sourcePoint" />
+            <mxPoint x="675" y="1026" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c41" edge="1" parent="1" style="html=1;endArrow=open;endSize=7;dashed=1;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="6. mostrarResumenTrasvase()">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="665" y="1060" as="sourcePoint" />
+            <mxPoint x="95" y="1060" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c42" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;endSize=7;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="7.1. pulsarModificar()">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="95" y="1138" as="sourcePoint" />
+            <mxPoint x="665" y="1138" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c43" edge="1" parent="1" style="html=1;endArrow=open;endSize=7;dashed=1;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="7.2. mostrarFormularioConDatosPrevios()">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="665" y="1172" as="sourcePoint" />
+            <mxPoint x="95" y="1172" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c44" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;endSize=7;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="7. confirmarTrasvase()">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="95" y="1246" as="sourcePoint" />
+            <mxPoint x="665" y="1246" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c45" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=30;height=18;fontStyle=1;fillColor=none;swimlaneFillColor=none;strokeColor=#4d4d4d;fontSize=10;fontFamily=Helvetica;fontColor=#000000;" value="alt" vertex="1">
+          <mxGeometry height="192" width="2016" x="30" y="1094" as="geometry" />
+        </mxCell>
+        <mxCell id="c46" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=10;fontFamily=Helvetica;fontColor=#000000;" value="[Excepción Paso 7: el gerente pulsa &amp;quot;Modificar&amp;quot;]" vertex="1">
+          <mxGeometry height="16" width="264" x="906" y="1096" as="geometry" />
+        </mxCell>
+        <mxCell id="c47" edge="1" parent="1" style="html=1;endArrow=none;dashed=1;strokeColor=#4d4d4d;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30" y="1198" as="sourcePoint" />
+            <mxPoint x="2046" y="1198" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c48" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=10;fontFamily=Helvetica;fontColor=#000000;" value="[Secuencia normal: el gerente confirma]" vertex="1">
+          <mxGeometry height="16" width="224" x="926" y="1201" as="geometry" />
+        </mxCell>
+        <mxCell id="c49" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=30;height=18;fontStyle=1;fillColor=none;swimlaneFillColor=none;strokeColor=#4d4d4d;fontSize=10;fontFamily=Helvetica;fontColor=#000000;" value="alt" vertex="1">
+          <mxGeometry height="806" width="2034" x="21" y="506" as="geometry" />
+        </mxCell>
+        <mxCell id="c50" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=10;fontFamily=Helvetica;fontColor=#000000;" value="[Excepción Paso 4: el depósito de origen y el de destino son el mismo]" vertex="1">
+          <mxGeometry height="16" width="383" x="846" y="508" as="geometry" />
+        </mxCell>
+        <mxCell id="c51" edge="1" parent="1" style="html=1;endArrow=none;dashed=1;strokeColor=#4d4d4d;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="21" y="610" as="sourcePoint" />
+            <mxPoint x="2054" y="610" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c52" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=10;fontFamily=Helvetica;fontColor=#000000;" value="[Excepción Paso 4: la cantidad supera el aceite disponible en el origen]" vertex="1">
+          <mxGeometry height="16" width="388" x="844" y="613" as="geometry" />
+        </mxCell>
+        <mxCell id="c53" edge="1" parent="1" style="html=1;endArrow=none;dashed=1;strokeColor=#4d4d4d;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="21" y="718" as="sourcePoint" />
+            <mxPoint x="2054" y="718" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c54" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=10;fontFamily=Helvetica;fontColor=#000000;" value="[Excepción Paso 5: la cantidad excede el espacio libre del destino]" vertex="1">
+          <mxGeometry height="16" width="362" x="856" y="721" as="geometry" />
+        </mxCell>
+        <mxCell id="c55" edge="1" parent="1" style="html=1;endArrow=none;dashed=1;strokeColor=#4d4d4d;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="21" y="826" as="sourcePoint" />
+            <mxPoint x="2054" y="826" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c56" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=10;fontFamily=Helvetica;fontColor=#000000;" value="[Excepción Paso 5: se mezclaría ecológico con API (REGN-009)]" vertex="1">
+          <mxGeometry height="16" width="346" x="865" y="829" as="geometry" />
+        </mxCell>
+        <mxCell id="c57" edge="1" parent="1" style="html=1;endArrow=none;dashed=1;strokeColor=#4d4d4d;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="21" y="934" as="sourcePoint" />
+            <mxPoint x="2054" y="934" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c58" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=10;fontFamily=Helvetica;fontColor=#000000;" value="[Trasvase válido]" vertex="1">
+          <mxGeometry height="16" width="100" x="988" y="937" as="geometry" />
+        </mxCell>
+        <mxCell id="c59" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=39;height=18;fontStyle=1;fillColor=none;swimlaneFillColor=none;strokeColor=#4d4d4d;fontSize=10;fontFamily=Helvetica;fontColor=#000000;" value="loop" vertex="1">
+          <mxGeometry height="1066" width="2052" x="12" y="272" as="geometry" />
+        </mxCell>
+        <mxCell id="c60" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=10;fontFamily=Helvetica;fontColor=#000000;" value="[Hasta confirmar un trasvase válido (Pasos 2-7)]" vertex="1">
+          <mxGeometry height="16" width="266" x="905" y="274" as="geometry" />
+        </mxCell>
+        <mxCell id="c61" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;endSize=7;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="8a. ejecutarTrasvase(idOrigen, idDestino, cantidad, comentariosMezcla, idUsuario)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="675" y="1358" as="sourcePoint" />
+            <mxPoint x="1180" y="1358" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c62" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;endSize=7;align=left;verticalAlign=middle;spacingLeft=4;labelBackgroundColor=none;fontSize=11;rounded=0;fontFamily=Helvetica;fontColor=#000000;" value="8b. asignarFechaHoraActual()">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1218" y="1392" />
+              <mxPoint x="1218" y="1412" />
+            </Array>
+            <mxPoint x="1190" y="1392" as="sourcePoint" />
+            <mxPoint x="1190" y="1412" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c63" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;endSize=7;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="8c. registrarTrasvase(datos, fechaHora)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1190" y="1436" as="sourcePoint" />
+            <mxPoint x="1782" y="1436" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c64" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff4c2;strokeColor=#d6b656;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="Crea el Trasvase y el nuevo&lt;br&gt;LoteAceite en el depósito destino" vertex="1">
+          <mxGeometry height="42" width="202" x="1810" y="1470" as="geometry" />
+        </mxCell>
+        <mxCell id="c65" edge="1" parent="1" style="html=1;endArrow=open;endSize=7;dashed=1;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="8d. trasvaseRegistrado(idTrasvase, idLoteAceite)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1782" y="1524" as="sourcePoint" />
+            <mxPoint x="1190" y="1524" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c66" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;endSize=7;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="9a. actualizarOcupacion(idOrigen, idDestino, cantidad)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1190" y="1558" as="sourcePoint" />
+            <mxPoint x="1782" y="1558" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c67" edge="1" parent="1" style="html=1;endArrow=open;endSize=7;dashed=1;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="9b. ocupacionActualizada(OK)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1782" y="1592" as="sourcePoint" />
+            <mxPoint x="1190" y="1592" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c68" edge="1" parent="1" style="html=1;endArrow=open;endSize=7;dashed=1;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="9c. confirmarTrasvase(idTrasvase)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1180" y="1626" as="sourcePoint" />
+            <mxPoint x="675" y="1626" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c69" edge="1" parent="1" style="html=1;endArrow=open;endSize=7;dashed=1;verticalAlign=bottom;labelBackgroundColor=none;fontSize=11;fontFamily=Helvetica;fontColor=#000000;" value="9. mostrarConfirmacion(&amp;quot;Trasvase registrado correctamente&amp;quot;)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="665" y="1660" as="sourcePoint" />
+            <mxPoint x="95" y="1660" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
