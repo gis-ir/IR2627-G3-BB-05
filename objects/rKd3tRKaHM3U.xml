@@ -16,7 +16,7 @@
 
 3. Solo las pasarelas conocen a los sistemas externos. Un cambio en el ERP o en la Intranet de Oleoestepa afecta únicamente a su pasarela (RQNF-007).
 
-4. El sistema no escribe en el ERP: la pasarela del ERP es de solo lectura (RQG-001, RQG-002).
+4. El sistema no escribe en el ERP: la pasarela del ERP es de solo lectura (RQF-010, RQF-011).
 
 **Capa de presentación**
 
@@ -31,10 +31,10 @@ Ambos paquetes utilizan además Usuarios y control de acceso.
 
 | Paquete | Responsabilidad | Utiliza | Requisitos |
 | :--- | :--- | :--- | :--- |
-| Registro y seguimiento de la producción («subsistema») | Registra los parámetros del proceso de molturación: temperatura de la masa, dosis de talco, tiempos y velocidades de batido y centrifugado, y cantidad y temperatura del agua. Los asocia al proceso de molturación correspondiente y admite el registro durante la operación o al cierre del turno. | Pasarela de lectura del ERP | Subsistema 1 de la ERS; OBJN-001, OBJN-002; RQI-003; REGN-003 |
-| Gestión de incidencias («subsistema») | Registra las incidencias (tipo, fecha y hora, zona afectada, gravedad y resolución) y las vincula a la línea y al lote afectados. Emite alertas ante averías o desviaciones críticas del proceso, como una temperatura de la masa superior a 27 ºC. | Registro y seguimiento de la producción; Pasarela de lectura del ERP | Subsistema 2 de la ERS; OBJN-003; RQI-013; REGN-004 |
+| Registro y seguimiento de la producción («subsistema») | Registra los parámetros del proceso de molturación: temperatura de la masa, dosis de talco, tiempos y velocidades de batido y centrifugado, y cantidad y temperatura del agua. Los asocia al proceso de molturación correspondiente y admite el registro durante la operación o al cierre del turno. También registra la planificación y el vaciado de las tolvas, los trasvases entre depósitos y las expediciones. | Pasarela de lectura del ERP | Subsistema 1 de la ERS; OBJN-001, OBJN-002; RQI-003; REGN-003 |
+| Gestión de incidencias («subsistema») | Registra las incidencias (tipo, fecha y hora, zona afectada, gravedad y resolución) y las vincula a la línea y al lote afectados. Emite alertas ante averías o desviaciones críticas del proceso, como una temperatura de la masa superior a 27 ºC. | Registro y seguimiento de la producción; Pasarela de lectura del ERP | Subsistema 2 de la ERS; OBJN-003; RQI-004, RQI-013; REGN-004 |
 | Consulta e informes de trazabilidad («subsistema») | Reúne, para un lote o un depósito, la procedencia de la aceituna, los parámetros registrados y las incidencias ocurridas, y genera el informe de trazabilidad. Solo consulta información: no la modifica. | Registro y seguimiento de la producción; Gestión de incidencias; Pasarela de lectura del ERP; Pasarela con Oleoestepa | Subsistema 3 de la ERS; OBJN-004; RQI-005; RQNF-010 |
-| Usuarios y control de acceso | Identifica a cada usuario, determina qué puede hacer según su rol y permite saber quién registró cada dato. | — | RQI-014; RQNF-013, RQNF-015 |
+| Usuarios y control de acceso | Identifica a cada usuario, determina qué puede hacer según su rol y permite saber quién registró cada dato. | — | RQI-012; RQNF-013, RQNF-015 |
 
 Todos los paquetes de esta capa utilizan Persistencia de datos propios.
 
@@ -42,9 +42,9 @@ Todos los paquetes de esta capa utilizan Persistencia de datos propios.
 
 | Paquete | Responsabilidad | Utiliza | Requisitos |
 | :--- | :--- | :--- | :--- |
-| Persistencia de datos propios | Almacena la información que genera el propio sistema: parámetros del proceso, incidencias, alertas y usuarios. | — | RQI-003, RQI-013, RQI-014 |
-| Pasarela de lectura del ERP | Ofrece al resto del sistema, en modo de solo lectura, la información que ya gestionan Cemawin y Trazamolino: recepciones de aceituna, socios y parcelas, lotes, líneas y procesos de molturación, movimientos de tolvas, depósitos, trasvases y expediciones. | Cemawin y Trazamolino (sistema externo) | RQG-001, RQG-002, RQNF-007; RQI-001, RQI-002, RQI-006, RQI-007, RQI-008, RQI-010, RQI-011, RQI-012 |
-| Pasarela con Oleoestepa | Envía a la Intranet de Oleoestepa la caracterización de los depósitos y obtiene las analíticas asociadas a sus códigos QR. | Intranet de Oleoestepa (sistema externo) | RQG-003, RQNF-016 |
+| Persistencia de datos propios | Almacena la información que genera el propio sistema: parámetros del proceso, incidencias, alertas, usuarios, la planificación y los vaciados de las tolvas, los procesos de molturación que inicia, los trasvases y las expediciones. | — | RQI-003, RQI-004, RQI-007, RQI-008, RQI-010, RQI-011, RQI-012, RQI-013 |
+| Pasarela de lectura del ERP | Ofrece al resto del sistema, en modo de solo lectura, la información que ya gestionan Cemawin y Trazamolino: recepciones de aceituna, socios y parcelas, lotes, líneas y procesos de molturación, movimientos de tolvas, depósitos, trasvases y expediciones. | Cemawin y Trazamolino (sistema externo) | RQF-010, RQF-011, RQNF-007; RQI-001, RQI-002, RQI-006, RQI-007, RQI-008, RQI-009, RQI-010, RQI-011 |
+| Pasarela con Oleoestepa | Envía a la Intranet de Oleoestepa la caracterización de los depósitos y obtiene las analíticas asociadas a sus códigos QR. | Intranet de Oleoestepa (sistema externo) | RQF-013, RQF-014 |
 
 **Sistemas externos**
 
@@ -52,7 +52,7 @@ Cemawin y Trazamolino, de Uniagro, forman el ERP actual de la cooperativa: conta
 
 **Reparto de la información**
 
-El sistema solo almacena la información que el ERP no recoge: parámetros del proceso (RQI-003), incidencias y alertas (RQI-013) y usuarios (RQI-014). El resto se obtiene del ERP a través de la pasarela y no se duplica (RQG-002). Ambas partes se relacionan mediante los identificadores del ERP: proceso de molturación, línea, lote, depósito y vale de recepción.
+El sistema almacena la información que genera él mismo: parámetros del proceso (RQI-003), incidencias (RQI-004), alertas (RQI-013), usuarios (RQI-012) y los registros de planificación y vaciado de tolvas, procesos de molturación, trasvases y expediciones que se hacen desde la aplicación (RQI-007, RQI-008, RQI-010, RQI-011). El resto se obtiene del ERP a través de la pasarela y no se duplica (RQF-011). Ambas partes se relacionan mediante los identificadores del ERP: proceso de molturación, línea, lote, depósito y vale de recepción.
 ]]></markdownProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object" traceType=":Proteus-dependency"/>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>

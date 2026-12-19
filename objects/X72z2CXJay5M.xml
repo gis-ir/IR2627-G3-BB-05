@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<object id="X72z2CXJay5M" classes="parameter" acceptedChildren=":Proteus-none" acceptedParents="system-operation">
+  <properties>
+    <stringProperty name=":Proteus-name" category="general"><![CDATA[incluirQR]]></stringProperty>
+    <stringProperty name="type" category="general"><![CDATA[boolean]]></stringProperty>
+    <markdownProperty name="description" category="detail"><![CDATA[Indica si se genera el código QR.]]></markdownProperty>
+    <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
+  </properties>
+  <children/>
+</object>

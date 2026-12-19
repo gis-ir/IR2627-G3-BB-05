@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<object id="kZcHiU8p74Cu" classes="parameter" acceptedChildren=":Proteus-none" acceptedParents="system-operation">
+  <properties>
+    <stringProperty name=":Proteus-name" category="general"><![CDATA[datos]]></stringProperty>
+    <stringProperty name="type" category="general"><![CDATA[Parametro[1..*]]]></stringProperty>
+    <markdownProperty name="description" category="detail"><![CDATA[Mediciones introducidas: dosis de talco, temperatura de la masa, velocidad de centrifugación, y cantidad y temperatura del agua.]]></markdownProperty>
+    <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
+  </properties>
+  <children/>
+</object>

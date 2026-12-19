@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<object id="iV83FfFeweFs" classes="model-element system-operation" acceptedChildren="parameter" acceptedParents=":Proteus-any">
+  <properties>
+    <codeProperty name=":Proteus-code" category="general" inmutable="true">
+      <prefix><![CDATA[OPSIS-]]></prefix>
+      <number>006</number>
+      <suffix><![CDATA[]]></suffix>
+    </codeProperty>
+    <stringProperty name=":Proteus-name" category="general"><![CDATA[ejecutarPlanificacionLote]]></stringProperty>
+    <dateProperty name=":Proteus-date" category="general">2026-12-19</dateProperty>
+    <stringProperty name="version" category="general"><![CDATA[1.0]]></stringProperty>
+    <traceProperty name="authors" category="general" acceptedTargets="stakeholder" traceType=":Proteus-author">
+      <trace target="TqtP93SNh5qQ" traceType=":Proteus-author"/>
+    </traceProperty>
+    <traceProperty name="sources" category="general" acceptedTargets="stakeholder" traceType=":Proteus-information-source"/>
+    <markdownProperty name="result-type" category="detail" tooltip="result-type"><![CDATA[LoteTolva]]></markdownProperty>
+    <markdownProperty name="description" category="detail"><![CDATA[Esta operación del sistema registra la asignación de una recepción, o de parte de ella, a una tolva.]]></markdownProperty>
+    <markdownProperty name="precondition" category="pre-post"><![CDATA[La asignación se ha validado con validarAsignacionTolva.]]></markdownProperty>
+    <markdownProperty name="postcondition" category="pre-post"><![CDATA[Se crea el lote de tolva en el orden de molienda indicado y se actualizan la capacidad ocupada y el estado de la tolva.]]></markdownProperty>
+    <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement model-element" traceType=":Proteus-dependency">
+      <trace target="BjF73GFtjLX4" traceType=":Proteus-dependency"/>
+      <trace target="TskgcQ7y3mvz" traceType=":Proteus-dependency"/>
+      <trace target="Rne7cjhQSaEQ" traceType=":Proteus-dependency"/>
+      <trace target="b2QXxVTeYr4N" traceType=":Proteus-dependency"/>
+    </traceProperty>
+    <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
+  </properties>
+  <children>
+    <child id="faamXMBX8XvZ"/>
+    <child id="cvVmCHwtRDcL"/>
+    <child id="GWgKBM4hHnZm"/>
+    <child id="s3kRPSoUj34t"/>
+    <child id="4EujBktJtJBN"/>
+  </children>
+</object>

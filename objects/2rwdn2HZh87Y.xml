@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<object id="2rwdn2HZh87Y" classes="parameter" acceptedChildren=":Proteus-none" acceptedParents="system-operation">
+  <properties>
+    <stringProperty name=":Proteus-name" category="general"><![CDATA[linea]]></stringProperty>
+    <stringProperty name="type" category="general"><![CDATA[LineaMolturacion]]></stringProperty>
+    <markdownProperty name="description" category="detail"><![CDATA[Línea en la que se produce la desviación.]]></markdownProperty>
+    <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
+  </properties>
+  <children/>
+</object>

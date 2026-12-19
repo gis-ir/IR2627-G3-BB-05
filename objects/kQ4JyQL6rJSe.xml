@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<object id="kQ4JyQL6rJSe" classes="parameter" acceptedChildren=":Proteus-none" acceptedParents="system-operation">
+  <properties>
+    <stringProperty name=":Proteus-name" category="general"><![CDATA[idTolva]]></stringProperty>
+    <stringProperty name="type" category="general"><![CDATA[Tolva]]></stringProperty>
+    <markdownProperty name="description" category="detail"><![CDATA[Tolva que se vacía.]]></markdownProperty>
+    <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
+  </properties>
+  <children/>
+</object>

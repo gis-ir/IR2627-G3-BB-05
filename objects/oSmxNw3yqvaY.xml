@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<object id="oSmxNw3yqvaY" classes="model-element system-operation" acceptedChildren="parameter" acceptedParents=":Proteus-any">
+  <properties>
+    <codeProperty name=":Proteus-code" category="general" inmutable="true">
+      <prefix><![CDATA[OPSIS-]]></prefix>
+      <number>022</number>
+      <suffix><![CDATA[]]></suffix>
+    </codeProperty>
+    <stringProperty name=":Proteus-name" category="general"><![CDATA[obtenerTrazabilidad]]></stringProperty>
+    <dateProperty name=":Proteus-date" category="general">2026-12-19</dateProperty>
+    <stringProperty name="version" category="general"><![CDATA[1.0]]></stringProperty>
+    <traceProperty name="authors" category="general" acceptedTargets="stakeholder" traceType=":Proteus-author">
+      <trace target="TqtP93SNh5qQ" traceType=":Proteus-author"/>
+    </traceProperty>
+    <traceProperty name="sources" category="general" acceptedTargets="stakeholder" traceType=":Proteus-information-source"/>
+    <markdownProperty name="result-type" category="detail" tooltip="result-type"><![CDATA[Recepcion[*], Agricultor[*], Parcela[*], Parametro[*] e Incidencia[*]]]></markdownProperty>
+    <markdownProperty name="description" category="detail"><![CDATA[Esta operación del sistema reúne la información de trazabilidad de un lote o de un depósito.]]></markdownProperty>
+    <markdownProperty name="precondition" category="pre-post"><![CDATA[El código se ha validado con validarCodigo.]]></markdownProperty>
+    <markdownProperty name="postcondition" category="pre-post"><![CDATA[No modifica nada.
+
+- Del ERP (RQF-010, RQF-011): la procedencia de la aceituna (agricultores, parcelas y variedades), las recepciones, los lotes, los procesos de molturación, las tolvas, los depósitos y los trasvases.
+- Del propio sistema (RQF-012): los parámetros y las incidencias registrados.
+- Si el ERP no responde, devuelve solo los datos propios, con un aviso.]]></markdownProperty>
+    <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement model-element" traceType=":Proteus-dependency">
+      <trace target="QxTB2kZSFwLv" traceType=":Proteus-dependency"/>
+      <trace target="X9pBYsk7fQ8n" traceType=":Proteus-dependency"/>
+      <trace target="6JRjzwBNbgNr" traceType=":Proteus-dependency"/>
+      <trace target="hoGPSzx3ZGRw" traceType=":Proteus-dependency"/>
+      <trace target="dSXncP35c3RJ" traceType=":Proteus-dependency"/>
+    </traceProperty>
+    <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
+  </properties>
+  <children>
+    <child id="bHn95kJTCLDg"/>
+  </children>
+</object>

@@ -1,0 +1,89 @@
+@startuml
+skinparam defaultFontName Arial
+skinparam dpi 150
+skinparam shadowing false
+skinparam componentStyle uml2
+skinparam nodesep 40
+skinparam ranksep 55
+skinparam component {
+  BackgroundColor #FFFFFF
+  BorderColor #1F2933
+}
+skinparam interface {
+  BackgroundColor #FFFFFF
+  BorderColor #1F2933
+}
+skinparam note {
+  BackgroundColor #FFFDF2
+  BorderColor #8A8A8A
+}
+
+component "Interfaz de planta" as UIP <<presentación>>
+component "Interfaz de gerencia" as UIG <<presentación>>
+
+interface "IParametrosProceso" as IPP
+interface "ITolvas" as ITO
+interface "IBodega" as IBO
+interface "IIncidencias" as IIN
+interface "ITrazabilidad" as ITR
+
+component "Registro y seguimiento\nde la producción" as REG <<subsistema>>
+component "Gestión de\nincidencias" as INC <<subsistema>>
+component "Consulta e informes\nde trazabilidad" as TRZ <<subsistema>>
+
+UIP ..> IPP : usa
+UIP ..> IIN : usa
+UIG ..> ITO : usa
+UIG ..> IBO : usa
+UIG ..> IIN : usa
+UIG ..> ITR : usa
+
+IPP -- REG
+ITO -- REG
+IBO -- REG
+IIN -- INC
+ITR -- TRZ
+
+REG .[norank].> IIN : usa
+REG -[hidden]right- INC
+INC -[hidden]right- TRZ
+
+note bottom of REG
+  <b>IParametrosProceso</b>
+  validarLoteActivo(codigoLote)
+  prevalidarParametros(datos)
+  guardarParametros(datos, idProceso, idUsuario)
+
+  <b>ITolvas</b>
+  obtenerTolvasYRecepcionesSinAsignar()
+  validarAsignacionTolva(idRecepcion, idTolva)
+  ejecutarPlanificacionLote(idRecepcion, idTolva, kg, orden, idUsuario)
+  obtenerTolvasConAceitunaPlanificada()
+  obtenerLineasMolturacionLibres()
+  prepararResumenVaciado(idTolva, idLinea)
+  ejecutarVaciadoYCrearProceso(idTolva, idLinea, fechaHoraInicio)
+
+  <b>IBodega</b>
+  obtenerDepositos()
+  validarTrasvase(idOrigen, idDestino, cantidad)
+  ejecutarTrasvase(idOrigen, idDestino, cantidad, comentariosMezcla, idUsuario)
+  procesarDatosExpedicion(datos, extracciones, qr)
+  firmarYGenerarAlbaran(idExpedicion, firmaTactil)
+  confirmarSalidaExpedicion(idExpedicion)
+end note
+
+note bottom of INC
+  <b>IIncidencias</b>
+  obtenerDatosFormularioIncidencia()
+  prepararResumenIncidencia(datos)
+  registrarIncidencia(datos, fechaHoraIncidencia, idUsuario)
+  generarIncidenciaAutomatica(linea, lote, motivo)
+end note
+
+note bottom of TRZ
+  <b>ITrazabilidad</b>
+  validarCodigo(codigo)
+  obtenerTrazabilidad(codigo)
+  generarInforme(codigo, incluirQR)
+end note
+@enduml

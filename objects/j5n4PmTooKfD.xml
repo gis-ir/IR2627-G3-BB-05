@@ -10,8 +10,8 @@
 | :--- | :--- | :--- | :--- | :--- |
 | RQF-010 | Consulta de recepciones, lotes, procesos de molturación, movimientos de tolvas, depósitos, trasvases y expediciones | Trazamolino | Uniagro (Antequera) | Pendiente de facilitar por Uniagro |
 | RQF-011 | Consulta de socios, parcelas y variedades | Cemawin (gestión de cultivos) | Uniagro (Antequera) | Pendiente de facilitar por Uniagro |
-| RQF-013 | Envío de la caracterización de los depósitos | Intranet de Oleoestepa | Oleoestepa | Especificaciones técnicas pendientes de facilitar por Oleoestepa (RQG-003) |
-| RQF-014 | Consulta de analíticas por código QR | Intranet de Oleoestepa | Oleoestepa | Especificaciones técnicas pendientes de facilitar por Oleoestepa (RQG-003) |]]></markdownProperty>
+| RQF-013 | Envío de la caracterización de los depósitos | Intranet de Oleoestepa | Oleoestepa | Especificaciones técnicas pendientes de facilitar por Oleoestepa |
+| RQF-014 | Consulta de analíticas por código QR | Intranet de Oleoestepa | Oleoestepa | Especificaciones técnicas pendientes de facilitar por Oleoestepa |]]></markdownProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object" traceType=":Proteus-dependency"/>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>

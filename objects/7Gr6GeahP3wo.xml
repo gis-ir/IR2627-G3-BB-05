@@ -4,5 +4,35 @@
     <stringProperty name=":Proteus-name" category="general"><![CDATA[Descripción de la interfaz de servicios del sistema]]></stringProperty>
     <markdownProperty name="comments" category="general"><![CDATA[]]></markdownProperty>
   </properties>
-  <children/>
+  <children>
+    <child id="xw2Ven8ETWNd"/>
+    <child id="7X7KhbNzejwc"/>
+    <child id="gmRXt2Cc76ny"/>
+    <child id="5YMT3SgApKK2"/>
+    <child id="uRMbSFeRaDHj"/>
+    <child id="oEsPHstfPDp4"/>
+    <child id="nLEcdsPWu2wa"/>
+    <child id="6KSzYCE9iaih"/>
+    <child id="iV83FfFeweFs"/>
+    <child id="mWMAgispKWdS"/>
+    <child id="UbXF4cKB9JC3"/>
+    <child id="c3ueKCxuQmQK"/>
+    <child id="iMERiikK3x7r"/>
+    <child id="WBA4MYYUrZx2"/>
+    <child id="brrYFYi2L3Pt"/>
+    <child id="3nC7WERSXfwD"/>
+    <child id="hP3pQ9p8vtcP"/>
+    <child id="xzfdkjc5Wk6e"/>
+    <child id="QGrAkhuCWgHT"/>
+    <child id="eBZQkVjvGyJs"/>
+    <child id="fFDLayyowEnW"/>
+    <child id="ZKm6apVx7iz9"/>
+    <child id="KoQXRzK9CLqX"/>
+    <child id="QX5c25P6oV6v"/>
+    <child id="Kqo7ZtpTPMcp"/>
+    <child id="kS9bnr8VJuCx"/>
+    <child id="wCttiGdAsprB"/>
+    <child id="oSmxNw3yqvaY"/>
+    <child id="XiviPkWBpUyS"/>
+  </children>
 </object>

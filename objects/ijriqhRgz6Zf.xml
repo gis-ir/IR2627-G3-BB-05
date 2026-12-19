@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<object id="ijriqhRgz6Zf" classes="parameter" acceptedChildren=":Proteus-none" acceptedParents="system-operation">
+  <properties>
+    <stringProperty name=":Proteus-name" category="general"><![CDATA[idProceso]]></stringProperty>
+    <stringProperty name="type" category="general"><![CDATA[ProcesoMolturacion]]></stringProperty>
+    <markdownProperty name="description" category="detail"><![CDATA[Proceso de molturación al que pertenecen.]]></markdownProperty>
+    <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
+  </properties>
+  <children/>
+</object>

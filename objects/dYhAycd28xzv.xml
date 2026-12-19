@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<object id="dYhAycd28xzv" classes="parameter" acceptedChildren=":Proteus-none" acceptedParents="system-operation">
+  <properties>
+    <stringProperty name=":Proteus-name" category="general"><![CDATA[cantidad]]></stringProperty>
+    <stringProperty name="type" category="general"><![CDATA[decimal]]></stringProperty>
+    <markdownProperty name="description" category="detail"><![CDATA[Cantidad trasvasada.]]></markdownProperty>
+    <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
+  </properties>
+  <children/>
+</object>

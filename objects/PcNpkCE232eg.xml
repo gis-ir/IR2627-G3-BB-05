@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<object id="PcNpkCE232eg" classes="parameter" acceptedChildren=":Proteus-none" acceptedParents="system-operation">
+  <properties>
+    <stringProperty name=":Proteus-name" category="general"><![CDATA[datos]]></stringProperty>
+    <stringProperty name="type" category="general"><![CDATA[Incidencia]]></stringProperty>
+    <markdownProperty name="description" category="detail"><![CDATA[Tipo, zona, recurso afectado, gravedad, comentarios y si ya está resuelta.]]></markdownProperty>
+    <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
+  </properties>
+  <children/>
+</object>

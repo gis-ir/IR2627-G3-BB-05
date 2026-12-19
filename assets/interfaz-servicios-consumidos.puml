@@ -1,0 +1,63 @@
+@startuml
+skinparam defaultFontName Arial
+skinparam dpi 150
+skinparam shadowing false
+skinparam componentStyle uml2
+skinparam nodesep 45
+skinparam ranksep 55
+skinparam component {
+  BackgroundColor #FFFFFF
+  BorderColor #1F2933
+}
+skinparam interface {
+  BackgroundColor #FFFFFF
+  BorderColor #1F2933
+}
+skinparam note {
+  BackgroundColor #FFFDF2
+  BorderColor #8A8A8A
+}
+
+component "Registro y seguimiento\nde la producción" as REG <<subsistema>>
+component "Gestión de\nincidencias" as INC <<subsistema>>
+component "Consulta e informes\nde trazabilidad" as TRZ <<subsistema>>
+
+interface "IPasarelaERP" as IERP
+interface "IPasarelaOleoestepa" as IOLE
+
+component "Pasarela de lectura\ndel ERP" as PERP
+component "Pasarela con\nOleoestepa" as POLE
+
+component "Cemawin y Trazamolino\n(Uniagro)" as ERP <<sistema externo>> #E6E8EB
+component "Intranet de\nOleoestepa" as OLE <<sistema externo>> #E6E8EB
+
+REG ..> IERP : usa
+INC ..> IERP : usa
+TRZ ..> IERP : usa
+REG ..> IOLE : usa
+
+IERP -- PERP
+IOLE -- POLE
+
+PERP ..> ERP : usa\n(solo lectura)
+POLE ..> OLE : usa\n(lectura y envío)
+
+note left of PERP
+  <b>IPasarelaERP</b>
+  consultarProcesoActivo(codigoLote)
+  consultarRecursosPlanta()
+  consultarHistorico(codigo)
+  consultarProcedencia(recepciones)
+  consultarDepositos()
+  consultarSaldoDepositos(depositosSeleccionados)
+  consultarTolvasYRecepciones()
+  consultarTolvasConContenido()
+  consultarEstadoLineasMolturacion()
+end note
+
+note right of POLE
+  <b>IPasarelaOleoestepa</b>
+  obtenerCaracterizacionYAnaliticas(qr)
+  enviarCaracterizacionDeposito(deposito)
+end note
+@enduml
