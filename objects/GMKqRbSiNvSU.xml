@@ -21,7 +21,9 @@
 5. Posibles incidencias que pueden estar relacionadas con la producción de ese aceite en concreto.]]></markdownProperty>
     <fileProperty name="diagram" category="detail" tooltip="file-info"><![CDATA[22InformeTrazabilidad.png]]></fileProperty>
     <integerProperty name="width" category="detail" tooltip="width-info">100</integerProperty>
-    <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement model-element" traceType=":Proteus-dependency"/>
+    <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement model-element" traceType=":Proteus-dependency">
+      <trace target="QxTB2kZSFwLv" traceType=":Proteus-dependency"/>
+    </traceProperty>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>
   <children/>
