@@ -21,6 +21,14 @@ Además, en la derecha aparece un panel que indica el estado en el que se encont
     <integerProperty name="width" category="detail" tooltip="width-info">98</integerProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement model-element" traceType=":Proteus-dependency">
       <trace target="MopRunKgjwMW" traceType=":Proteus-dependency"/>
+      <trace target="Yg4yLNeETKhH" traceType=":Proteus-dependency"/>
+      <trace target="kNb8ZUP4huCM" traceType=":Proteus-dependency"/>
+      <trace target="ux2KufBetpMe" traceType=":Proteus-dependency"/>
+      <trace target="U545pTQwH7UG" traceType=":Proteus-dependency"/>
+      <trace target="6JRjzwBNbgNr" traceType=":Proteus-dependency"/>
+      <trace target="brrYFYi2L3Pt" traceType=":Proteus-dependency"/>
+      <trace target="3nC7WERSXfwD" traceType=":Proteus-dependency"/>
+      <trace target="hP3pQ9p8vtcP" traceType=":Proteus-dependency"/>
     </traceProperty>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>
