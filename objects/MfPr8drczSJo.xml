@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<object id="MfPr8drczSJo" classes="traceable-object meeting" acceptedChildren=":Proteus-none" acceptedParents=":Proteus-any">
+  <properties>
+    <codeProperty name=":Proteus-code" category="general" inmutable="true">
+      <prefix><![CDATA[MEET-]]></prefix>
+      <number>003</number>
+      <suffix><![CDATA[]]></suffix>
+    </codeProperty>
+    <stringProperty name=":Proteus-name" category="general"><![CDATA[Tercera reunión con el cliente para validar prototipo funcional]]></stringProperty>
+    <dateProperty name=":Proteus-date" category="general">2026-12-20</dateProperty>
+    <stringProperty name="version" category="general"><![CDATA[1.0]]></stringProperty>
+    <traceProperty name="authors" category="general" acceptedTargets="stakeholder" traceType=":Proteus-author">
+      <trace target="NJC6e4R9vBYQ" traceType=":Proteus-author"/>
+    </traceProperty>
+    <traceProperty name="sources" category="general" acceptedTargets="stakeholder" traceType=":Proteus-information-source"/>
+    <dateProperty name="date" category="detail">2026-12-20</dateProperty>
+    <timeProperty name="time" category="detail">11:30:00</timeProperty>
+    <stringProperty name="place" category="detail"><![CDATA[Reunión de Google Meet]]></stringProperty>
+    <traceProperty name="attenders" category="detail" acceptedTargets="stakeholder" traceType=":Proteus-information-source">
+      <trace target="kdViwUcgVYQQ" traceType=":Proteus-information-source"/>
+      <trace target="TqtP93SNh5qQ" traceType=":Proteus-information-source"/>
+      <trace target="GwxeYWvzQTWa" traceType=":Proteus-information-source"/>
+      <trace target="UuQk6c5yaiHc" traceType=":Proteus-information-source"/>
+      <trace target="B6JGAekwgRyb" traceType=":Proteus-information-source"/>
+      <trace target="NJC6e4R9vBYQ" traceType=":Proteus-information-source"/>
+      <trace target="QsBTFkJzCcTZ" traceType=":Proteus-information-source"/>
+    </traceProperty>
+    <markdownProperty name="results" category="results"><![CDATA[En la tercera reunión con Francisco Canela (gerente y responsable técnico de la almazara), se presentó y validó el prototipo funcional del sistema, en sus versiones web y móvil. Julián Canela mostró el flujo de trabajo del operario de molino (registro de operaciones, control de temperatura y actualización de las fases de batido, decantación y almacenamiento), la generación automática de incidencias al superarse los umbrales definidos, el informe de trazabilidad por depósito de la vista de gerencia, con opción de exportarlo, y el modo sin conexión en móvil, que sincroniza las operaciones pendientes al recuperar la red. Francisco valoró positivamente el prototipo y lo consideró suficiente para empezar a trabajar, a falta de los ajustes que surjan con el uso real. 
+
+Finalmente, en el equipo acordamos coordinar por el grupo la subida del prototipo, la documentación y el vídeo explicativo, para evitar solapamientos y entregas de última hora. La duración de la reunión fue de 44 minutos.]]></markdownProperty>
+    <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object" traceType=":Proteus-dependency"/>
+    <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
+  </properties>
+  <children/>
+</object>
