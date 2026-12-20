@@ -17,7 +17,9 @@
 
 Solo el gerente valida la expedición (RQNF-015).]]></markdownProperty>
     <traceProperty name="constrained-elements" category="detail" tooltip="constrained-elements" acceptedTargets="model-element" traceType=":Proteus-constrains"/>
-    <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement model-element" traceType=":Proteus-dependency"/>
+    <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement model-element" traceType=":Proteus-dependency">
+      <trace target="CSPZwPDDZ7zh" traceType=":Proteus-dependency"/>
+    </traceProperty>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>
   <children/>
